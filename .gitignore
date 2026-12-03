@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.streamlit/secrets.toml
+company.db
+
+*.bak
+app_backup.py
+*.db
+*.db-*
+.streamlit/secrets.toml
+.env
